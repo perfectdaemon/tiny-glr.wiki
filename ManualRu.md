@@ -38,6 +38,7 @@
         * Чекбокс (GuiCheckBox)
         * «Ползунок» (GuiSlider)
         * Слой (GuiLayout)
+        * Метка (GuiLabel)
         * Поддержка «9-patch»
     * Игровые экраны (Game Screens)
     * Сценограф
