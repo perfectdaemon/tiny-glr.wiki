@@ -28,3 +28,16 @@
     * Visualisator for sprites and text
   * 3D-graphics
     * Mesh
+  * GUI
+    * Rewiew
+    * GuiManager and GuiElement
+    * Button (GuiButton)
+    * Check box (GuiCheckBox)
+    * Slider (GuiSlider)
+    * Layer (GuiLayout)
+    * Label (GuiLabel)
+    * 9-patch support
+  * Game screens
+  * Set designer
+    * Node
+  * Working with files
