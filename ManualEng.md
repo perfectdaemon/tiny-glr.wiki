@@ -41,3 +41,26 @@
   * Set designer
     * Node
   * Working with files
+  * Supported files formats
+    * 2D-graphics
+    * 3D-graphics
+    * Other
+  * Particles
+  * Sounds and music
+  * Physics
+    * Box2D
+  * Math
+    * Vectors
+    * Matrix
+    * Quaternions
+    * Other
+  * Helper classes
+    * Stream
+    * Containers List, Pool, Dictionary, Stack
+    * Converter
+    * Action manager
+    * Log
+    * Tweener
+* Tools
+  * font
+  * pack
