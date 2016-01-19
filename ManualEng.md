@@ -1,35 +1,38 @@
 # Developer's manual
 * Introduction
-  * Brief essay and examples of games
-  * What you need to develop?
+  * Overview and game examples
+  * Development tools
   * Creating and setting up project
 * Architecture
   * Core entities and concepts
   * Life cycle of app
-  * Rewiew of modules
-* Creating an simple game
-* Complicate the game
+  * Modules overview
+* Creating simple game
+* Complicating the game
+  * Adding menus — working with Game Screens
+  * Using of ActionManager
+* Modules
   * Core
     * Input handling
     * Platform-specific code
     * Default assets
   * Render
-    * Rewiew
+    * Overview
     * Buffers - VBO, IBO, FBO
     * Shader
     * Texture
     * Texture atlas
     * Material
-    * Superclass "Render"
-  * 2D-graphics
+    * "Render" superclass
+  * 2D graphics
     * Sprite
     * Text
     * Fonts
-    * Visualisator for sprites and text
-  * 3D-graphics
+    * Sprites and text batches
+  * 3D graphics
     * Mesh
   * GUI
-    * Rewiew
+    * Overview
     * GuiManager and GuiElement
     * Button (GuiButton)
     * Check box (GuiCheckBox)
@@ -37,11 +40,11 @@
     * Layer (GuiLayout)
     * Label (GuiLabel)
     * 9-patch support
-  * Game screens
-  * Set designer
+  * Game Screens
+  * Scenegraph
     * Node
-  * Working with files
-  * Supported files formats
+  * File routines
+  * Supported assets formats
     * 2D-graphics
     * 3D-graphics
     * Other
@@ -56,11 +59,11 @@
     * Other
   * Helper classes
     * Stream
-    * Containers List, Pool, Dictionary, Stack
-    * Converter
+    * Containers: List, Pool, Dictionary, Stack
+    * Convert
     * Action manager
     * Log
     * Tweener
 * Tools
-  * font
-  * pack
+  * font — bitmap font generator
+  * pack — utility fo pack multiple files into one with compression
